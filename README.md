@@ -4,10 +4,7 @@ I'm a second-year Information Technology student at the University of South Flor
 
 ## About Me
 
-* 🎓 Studying Information Technology at USF
-* 💻 Interested in software development and web applications
-* 🌱 Currently learning JavaScript, React, Git, and GitHub
-* 🚀 Building projects to improve my coding and problem-solving skills
+I am an early undergraduate student interested in information retrieval, retrieval-augmented generation, LLM agents, and evidence-grounded AI systems. I learn by implementing core mechanisms from scratch and evaluating them with small reproducible experiments.
 
 ## Tech Stack
 
@@ -19,9 +16,9 @@ I'm a second-year Information Technology student at the University of South Flor
 
 ## Featured Projects
 
-* 
-* 
-* 
+* Hybrid-RAG
+* Research-agent — Work in Progress
+* practical-dsa
 
 ## Contact
 
