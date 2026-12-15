@@ -1,24 +1,23 @@
 # Hi, I'm Bao 👋
 
-I'm a second-year Information Technology student at the University of South Florida, currently learning software development, web technologies, and computer systems.
+I'm a second-year Computer Science student at the University of South Florida, currently focusing on machine learning.
 
 ## About Me
 
-I am an early undergraduate student interested in information retrieval, retrieval-augmented generation, LLM agents, and evidence-grounded AI systems. I learn by implementing core mechanisms from scratch and evaluating them with small reproducible experiments.
+I'm interested in how machine learning models work from the inside. I learn by implementing core mechanisms from scratch and evaluating them with small, reproducible experiments. My earlier projects focused on information retrieval, retrieval-augmented generation (RAG), and LLM agents.
 
 ## Tech Stack
 
-* HTML / CSS
-* JavaScript
-* React
-* Node.js
-* Git & GitHub
+* Python, C, C++
+* NumPy, Jupyter, sentence-transformers
+* pytest, Git & GitHub
+* HTML / CSS, JavaScript, React, Node.js
 
 ## Featured Projects
 
-* Hybrid-RAG
-* Research-agent — Work in Progress
-* practical-dsa
+* [Hybrid-RAG](https://github.com/trinhdangbao2018-ux/Hybrid-RAG): an offline question-answering system over local documents, evaluated on 63 questions
+* [Research-agent](https://github.com/trinhdangbao2018-ux/Research-agent): the tested foundation of a research agent (paused)
+* [practical-dsa](https://github.com/trinhdangbao2018-ux/practical-dsa): array and linked-list problems solved in C
 
 ## Contact
 
